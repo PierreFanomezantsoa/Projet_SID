@@ -1,0 +1,4 @@
+HIVE_HOST = "localhost"
+HIVE_PORT = 10000
+HIVE_USER = "root"
+HIVE_AUTH = "NOSASL"
